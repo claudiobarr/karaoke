@@ -1,0 +1,17 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Redireciona todas as chamadas de API para o servidor backend hospedado (ex: Render/Railway)
+# IMPORTANTE: Substitua a URL abaixo pela URL real do seu backend após hospedá-lo!
+[[redirects]]
+  from = "/api/*"
+  to = "https://karaoke-jgux.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+# Garante o funcionamento de rotas SPA (React) ao atualizar a página
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

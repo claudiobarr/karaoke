@@ -1,0 +1,8 @@
+{
+  "name": "Stage & Spotlight",
+  "description": "Um app de karaokê gamer no estilo The Voice com detector de tom em tempo real, rankings mundiais online e mentoria de técnicos famosos alimentados por Inteligência Artificial.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
