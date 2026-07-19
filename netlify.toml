@@ -6,7 +6,7 @@
 # IMPORTANTE: Substitua a URL abaixo pela URL real do seu backend após hospedá-lo!
 [[redirects]]
   from = "/api/*"
-  to = "https://karaoke-jgux.onrender.com/api/:splat"
+  to = "https://karaoke-backend-r773.onrender.com/api/:splat"
   status = 200
   force = true
 
